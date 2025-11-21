@@ -1,0 +1,15 @@
+### Test Health Check Endpoint
+GET http://0.0.0.0:3000/health_check
+
+### Test GA4GH starter kit endpoint
+GET http://0.0.0.0:3000/ga4gh/drs/v1/service-info
+
+
+### Test DRS object endpoint
+GET http://localhost:4500/ga4gh/drs/v1/objects/b8cd0667-2c33-4c9f-967b-161b905932c9
+
+### Test DRS object access method endpoint
+GET http://localhost:4500/ga4gh/drs/v1/objects/b8cd0667-2c33-4c9f-967b-161b905932c9
+
+### Get Authorization info about multiple DrsObjects
+OPTIONS http://localhost:4500/ga4gh/drs/v1/objects

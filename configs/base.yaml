@@ -1,0 +1,41 @@
+# DRS Service Configuration
+# Edit this file before starting the server to customize your DRS service
+
+service:
+  id: "com.example.drs"
+  name: "Example DRS API"
+  description: "The Data Repository Service (DRS) API provides a generic interface to data repositories so data consumers can access data objects in a standard way."
+  version: "1.13.4"
+  environment: "production"  # Options: production, development, test, staging
+  
+  # Service URLs
+  contactUrl: "mailto:support@example.com"
+  documentationUrl: "https://docs.example.com/docs/drs"
+  url: "https://drs-service.example.com"
+  
+  # Service type (should not be changed for DRS compliance)
+  type:
+    group: "org.ga4gh"
+    artifact: "drs"
+    version: "1.5.0"
+  
+  # Organization information
+  organization:
+    id: "com.example"
+    name: "Example Company"
+    url: "https://example.com"
+  
+  # Service timestamps (will be auto-generated if not provided)
+  createdAt: "2021-08-09T00:00:00Z"
+  updatedAt: "2021-08-09T12:30:00Z"
+
+# DRS-specific configuration
+drs:
+  # Since we're not implementing bulk operations, set to 1
+  maxBulkRequestLength: 1
+  
+  # These will be populated dynamically from the database
+  # but you can set initial/default values here
+  stats:
+    objectCount: 0
+    totalObjectSize: 0
